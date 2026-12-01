@@ -1,0 +1,357 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>VYTRON | Next Generation Software</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #090811;
+            color: #ffffff;
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            background: #100d1c;
+            border-bottom: 1px solid #30243e;
+            padding: 25px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .brand {
+            color: #b879ff;
+            font-size: 28px;
+            font-weight: bold;
+            letter-spacing: 5px;
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        nav a {
+            color: #ddd5eb;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #b879ff;
+        }
+
+        .hero {
+            min-height: 580px;
+            padding: 80px 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: radial-gradient(
+                ellipse at center,
+                #27113f,
+                #090811 70%
+            );
+        }
+
+        .logo {
+            width: 190px;
+            margin-bottom: 25px;
+            filter: drop-shadow(0 0 25px #792bce);
+        }
+
+        .hero h1 {
+            font-size: clamp(48px, 10vw, 90px);
+            letter-spacing: 8px;
+            color: #b879ff;
+            text-shadow: 0 0 35px #792bce;
+        }
+
+        .subtitle {
+            color: #b879ff;
+            letter-spacing: 4px;
+            font-size: 12px;
+            margin: 15px 0 35px;
+        }
+
+        .hero h2 {
+            font-size: 30px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            max-width: 650px;
+            color: #aaa3b9;
+            line-height: 1.8;
+        }
+
+        .button {
+            display: inline-block;
+            background: #792bce;
+            color: white;
+            padding: 17px 35px;
+            margin-top: 30px;
+            border-radius: 7px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .button:hover {
+            background: #9747e8;
+            box-shadow: 0 0 25px #792bce;
+        }
+
+        section {
+            padding: 75px 8%;
+        }
+
+        .section-title {
+            text-align: center;
+            color: #b879ff;
+            font-size: 32px;
+            margin-bottom: 40px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns:
+                repeat(auto-fit, minmax(240px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: #171426;
+            border: 1px solid #392b55;
+            border-radius: 12px;
+            padding: 30px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            border-color: #b879ff;
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            color: #b879ff;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            color: #aaa3b9;
+            line-height: 1.8;
+            font-size: 15px;
+        }
+
+        .about {
+            background: #100d1c;
+            text-align: center;
+        }
+
+        .about p,
+        .support p {
+            max-width: 750px;
+            margin: auto;
+            color: #aaa3b9;
+            line-height: 1.9;
+        }
+
+        .support {
+            text-align: center;
+        }
+
+        footer {
+            background: #100d1c;
+            border-top: 1px solid #30243e;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        footer h2 {
+            color: #b879ff;
+            letter-spacing: 5px;
+            margin-bottom: 15px;
+        }
+
+        footer p {
+            color: #898397;
+            font-size: 13px;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="brand">VYTRON</div>
+
+        <nav>
+            <a href="#inicio">INÍCIO</a>
+            <a href="#recursos">RECURSOS</a>
+            <a href="#sobre">SOBRE</a>
+            <a href="#suporte">SUPORTE</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <div class="hero" id="inicio">
+
+            <img
+                src="VytronLogo.png"
+                alt="Logo VYTRON"
+                class="logo"
+                onerror="this.style.display='none'"
+            >
+
+            <h1>VYTRON</h1>
+
+            <div class="subtitle">
+                NEXT GENERATION SOFTWARE
+            </div>
+
+            <h2>Tecnologia. Desempenho. Inovação.</h2>
+
+            <p>
+                Uma plataforma desenvolvida para oferecer
+                ferramentas de diagnóstico, monitoramento
+                de desempenho e gerenciamento de recursos
+                do seu computador.
+            </p>
+
+            <a href="#recursos" class="button">
+                CONHECER VYTRON
+            </a>
+
+        </div>
+
+        <section id="recursos">
+
+            <h2 class="section-title">
+                NOSSOS RECURSOS
+            </h2>
+
+            <div class="cards">
+
+                <article class="card">
+                    <h3>Diagnóstico de Hardware</h3>
+                    <p>
+                        Consulte informações sobre processador,
+                        placa de vídeo, memória RAM e sistema
+                        operacional.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>Monitoramento</h3>
+                    <p>
+                        Acompanhe a utilização do processador
+                        e da memória do seu computador.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>Game Center</h3>
+                    <p>
+                        Central de inicialização de jogos
+                        pela Steam e acesso a ferramentas
+                        independentes de treinamento.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>Conta VYTRON</h3>
+                    <p>
+                        Sistema de cadastro, autenticação
+                        online e confirmação de e-mail.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>Personalização</h3>
+                    <p>
+                        Configure suas preferências em uma
+                        interface moderna e intuitiva.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>Desenvolvimento</h3>
+                    <p>
+                        Plataforma em desenvolvimento,
+                        com novos recursos planejados.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <section class="about" id="sobre">
+
+            <h2 class="section-title">
+                SOBRE O VYTRON
+            </h2>
+
+            <p>
+                O VYTRON é um projeto de software voltado
+                para tecnologia, diagnóstico de computadores
+                e monitoramento de desempenho.
+                Nosso objetivo é reunir ferramentas úteis
+                em uma plataforma moderna, organizada
+                e de fácil utilização.
+            </p>
+
+        </section>
+
+        <section class="support" id="suporte">
+
+            <h2 class="section-title">
+                SUPORTE
+            </h2>
+
+            <p>
+                Nossa central de atendimento está em
+                desenvolvimento. Em breve, novos canais
+                de suporte estarão disponíveis.
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <h2>VYTRON</h2>
+
+        <p>NEXT GENERATION SOFTWARE</p>
+
+        <p>BEYOND LIMITS.</p>
+
+        <p>© 2026 VYTRON. Todos os direitos reservados.</p>
+
+    </footer>
+
+</body>
+</html>
